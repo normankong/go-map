@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Go Map support</title>
+<meta name="description" content="Help with Go Map: location indicator, Detailed Trails, imports, units and appearance.">
+<meta name="theme-color" content="#0B0F17">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="Go Map">
+<meta property="og:description" content="Your life as glowing trails on a dark, private map.">
+<meta property="og:image" content="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body><nav><div class="wrap">
+  <a class="brand" href="./"><img src="favicon.png" alt="">Go Map</a>
+  <div class="links"><a href="./">Home</a><a href="privacy.html">Privacy</a><a class="on" href="support.html">Support</a></div>
+</div></nav>
+<main class="wrap doc">
+<h1>Support</h1>
+<p class="muted">Questions about Go Map? Start here, or email <a href="mailto:info@hailicorn.com">info@hailicorn.com</a>.</p>
+
+<details open><summary>Why do I see the blue location indicator?</summary>
+<p>iOS shows the blue location pill when an app is tracking you in detail in the background. With Go Map's default settings you should not see it: in the background Go Map only uses Apple's low-power visit and significant-change alerts.</p>
+<p>If you turned on <kbd>Settings › Location › Detailed Trails</kbd>, Go Map records a detailed path while you move, and iOS shows the indicator during that time. It stops a couple of minutes after you stop moving. Turn Detailed Trails off to stop it.</p></details>
+
+<details><summary>What does Detailed Trails do?</summary>
+<p>Off (the default): trails are built from visits and significant location changes. This uses very little battery, but trails are rougher, often straight lines between places.</p>
+<p>On: while you move, Go Map records a detailed path in the background, so trails follow where you actually went. It uses more battery and shows the location indicator. While the app is open on screen, Go Map records in detail either way.</p></details>
+
+<details><summary>Why should I choose "Always" location access?</summary>
+<p>With <b>While Using</b>, Go Map can only record while it is open. <b>Always</b> lets it keep your trails when the app is closed, using the low-power alerts above. Change it in the iPhone Settings app under Go Map › Location.</p></details>
+
+<details><summary>How do I import my Google Maps Timeline?</summary>
+<ol>
+  <li>On the phone that has your Timeline, open <kbd>Google Maps › Settings › Personal content</kbd>, tap <b>Export Timeline data</b> and save the file to Files. It is usually called <kbd>location-history.json</kbd>.</li>
+  <li>In Go Map, open <kbd>Settings › Import past trails › Google Maps Timeline</kbd> and pick the file.</li>
+</ol>
+<p>The file is read on your iPhone. Nothing is uploaded.</p></details>
+
+<details><summary>How do I import GPX files?</summary>
+<p>Open <kbd>Settings › Import past trails › GPX Files</kbd> and pick the file from Files. If the GPX file is in another app, save it to Files first.</p></details>
+
+<details><summary>How do I add places from my photos?</summary>
+<p>Open <kbd>Settings › Import past trails › iPhone Photos</kbd> and allow Photos access. Go Map reads only the location and date of each photo. Photos taken close together in time and distance join into a trail; others show as small glowing dots.</p></details>
+
+<details><summary>Kilometres or miles?</summary>
+<p>Go to <kbd>Settings › Display › Distance units</kbd> and choose System default, Kilometres or Miles.</p></details>
+
+<details><summary>Light or Dark map?</summary>
+<p>Go to <kbd>Settings › Display › Appearance</kbd> and choose System, Light or Dark.</p></details>
+
+<details><summary>Why are trails smoothed but not snapped to roads?</summary>
+<p>GPS points wobble, so Go Map smooths your trails on your iPhone to remove jitter and spikes. Your original points are kept unchanged.</p>
+<p>Trails are not snapped to roads on purpose. Snapping would need a routing service, which would mean sending your movements to a server. It would also pull walks through parks, plazas and trails onto the nearest street. Smoothing keeps the shape of where you really went, privately.</p></details>
+
+<details><summary>How do I delete my data?</summary>
+<p>Use <kbd>Settings › Data › Delete all trail data</kbd>, or delete the app. See the <a href="privacy.html">privacy policy</a> for details.</p></details>
+
+<h2>Still stuck?</h2>
+<p>Email <a href="mailto:info@hailicorn.com">info@hailicorn.com</a> with your iPhone model, iOS version and the Go Map version (shown in <kbd>Settings › About</kbd>).</p>
+</main>
+<footer>© 2026 Hailicorn Consultant Limited<br><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a href="mailto:info@hailicorn.com">info@hailicorn.com</a><br>No trackers or analytics on this page.</footer>
+</body>
+</html>
