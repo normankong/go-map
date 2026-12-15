@@ -1,0 +1,143 @@
+/* Generated from tokens.json (Hailicorn 0.8.17) by tokens/generate.py. Do not edit by hand. */
+/* Theme: color-scheme drives light-dark(). Default follows the OS; <html data-theme=light|dark> forces one. */
+:root { color-scheme: light dark; }
+[data-theme=light] { color-scheme: light; }
+[data-theme=dark] { color-scheme: dark; }
+:root, [data-theme] {
+  --c-bg: light-dark(#E9EBEF, #0B0F17);
+  --c-surface: light-dark(#F4F5F7, #161D2A);
+  --c-surface-raised: light-dark(#F4F5F7, #1E2636);
+  --c-fill: light-dark(#DDE0E5, #232B3A);
+  --c-segment-on: light-dark(#F7F8FA, #3A4458);
+  --c-separator: light-dark(#D8DCE2, #283142);
+  --c-text: light-dark(#161B26, #F3EFE6);
+  --c-text-secondary: light-dark(#535C6E, #9AA3B4);
+  --c-tint: light-dark(#0A6B73, #5CC8CF);
+  --c-tint-soft: light-dark(#D3E8EA, #10343A);
+  --c-on-tint: light-dark(#FFFFFF, #0B0F17);
+  --c-night: light-dark(#2F4A9E, #9DB4F5);
+  --c-action: light-dark(#161B26, #F3EFE6);
+  --c-on-action: light-dark(#FFFFFF, #0B0F17);
+  --c-money: light-dark(#7A4F0F, #EFCB8C);
+  --c-warning: light-dark(#A63E0C, #FF9A6A);
+  --c-warning-soft: light-dark(#F3DED2, #3A2214);
+  --c-danger: light-dark(#B5223A, #FF7A85);
+  --c-danger-soft: light-dark(#F3DCDF, #3D1520);
+  --c-success: light-dark(#1F7A3D, #6BD58A);
+  --c-on-band: light-dark(#F3EFE6, #F3EFE6);
+  --c-plate: light-dark(#FFFFFF, #FFFFFF);
+  --c-on-plate: light-dark(#000000, #000000);
+  --c-scrim: light-dark(rgb(11 15 23 / 0.4), rgb(11 15 23 / 0.4));
+  --c-photo-control: light-dark(rgb(11 15 23 / 0.7), rgb(11 15 23 / 0.7));
+  --c-on-photo-control: light-dark(#FFFFFF, #FFFFFF);
+  --c-money-on-band: light-dark(#EFCB8C, #EFCB8C);
+  --c-band-action: light-dark(#F3EFE6, #F3EFE6);
+  --c-on-band-action: light-dark(#0B0F17, #0B0F17);
+  --scene-city-far: light-dark(#1C2142, #1C2142);
+  --scene-city-near: light-dark(#E9EBEF, #0B0F17);
+  --scene-window: light-dark(#FFD9A0, #FFD9A0);
+  --scene-star: light-dark(rgb(255 255 255 / 0.8), rgb(255 255 255 / 0.8));
+  --scene-sky: linear-gradient(180deg, light-dark(#0B0E37, #0B0E37) 0%, light-dark(#2B2766, #2B2766) 45%, light-dark(#6A4B82, #6A4B82) 80%, light-dark(#C46A5A, #C46A5A) 100%);
+  --photo-outline: light-dark(rgb(0 0 0 / 0.1), rgb(255 255 255 / 0.1));
+  /* v0.8.17 accent quick picks: to apply one, set --c-tint / --c-tint-soft / --c-on-tint to its three values (wheel picks: hailicorn-accent.mjs). */
+  --accent-sunrise-tint: light-dark(#B8391E, #FF8F78);
+  --accent-sunrise-tint-soft: light-dark(#EEE2E1, #342527);
+  --accent-sunrise-on-tint: light-dark(#FFFFFF, #0B0F17);
+  --accent-tangerine-tint: light-dark(#A44E01, #FFA56D);
+  --accent-tangerine-tint-soft: light-dark(#ECE4DE, #342926);
+  --accent-tangerine-on-tint: light-dark(#FFFFFF, #0B0F17);
+  --accent-marigold-tint: light-dark(#955900, #FFBE3F);
+  --accent-marigold-tint-soft: light-dark(#EBE5DE, #342D1E);
+  --accent-marigold-on-tint: light-dark(#FFFFFF, #0B0F17);
+  --accent-leaf-tint: light-dark(#457304, #9DD966);
+  --accent-leaf-tint-soft: light-dark(#E3E8DF, #243124);
+  --accent-leaf-on-tint: light-dark(#FFFFFF, #0B0F17);
+  --accent-mint-tint: light-dark(#037458, #72E4BC);
+  --accent-mint-tint-soft: light-dark(#DCE8E7, #1D3333);
+  --accent-mint-on-tint: light-dark(#FFFFFF, #0B0F17);
+  --accent-teal-tint: light-dark(#0A6B73, #5CC8CF);
+  --accent-teal-tint-soft: light-dark(#D3E8EA, #10343A);
+  --accent-teal-on-tint: light-dark(#FFFFFF, #0B0F17);
+  --accent-sky-tint: light-dark(#056E95, #60CBFF);
+  --accent-sky-tint-soft: light-dark(#DCE8ED, #192F3E);
+  --accent-sky-on-tint: light-dark(#FFFFFF, #0B0F17);
+  --accent-ocean-tint: light-dark(#0B64C6, #7BB3FF);
+  --accent-ocean-tint-soft: light-dark(#DDE6F2, #1E2B3E);
+  --accent-ocean-on-tint: light-dark(#FFFFFF, #0B0F17);
+  --accent-indigo-tint: light-dark(#5B55C9, #A5A7FF);
+  --accent-indigo-tint-soft: light-dark(#E5E5F2, #25293E);
+  --accent-indigo-on-tint: light-dark(#FFFFFF, #0B0F17);
+  --accent-violet-tint: light-dark(#8646C4, #C492FE);
+  --accent-violet-tint-soft: light-dark(#E9E4F2, #2A253E);
+  --accent-violet-on-tint: light-dark(#FFFFFF, #0B0F17);
+  --accent-plum-tint: light-dark(#A03F9B, #F38CEB);
+  --accent-plum-tint-soft: light-dark(#ECE3EE, #32243B);
+  --accent-plum-on-tint: light-dark(#FFFFFF, #0B0F17);
+  --accent-rose-tint: light-dark(#A72D6F, #FF84BE);
+  --accent-rose-tint-soft: light-dark(#ECE1E9, #342333);
+  --accent-rose-on-tint: light-dark(#FFFFFF, #0B0F17);
+}
+:root {
+  --font-display: 'Red Hat Display', 'SF Pro Rounded', sans-serif;
+  --font-text: -apple-system, BlinkMacSystemFont, 'SF Pro Text', Roboto, system-ui, sans-serif;
+  --font-web: 'Red Hat Text', system-ui, sans-serif;
+  --t-large-title: 700 2.125rem/1.206 var(--font-display);
+  --t-title: 700 1.375rem/1.273 var(--font-display);
+  --t-headline: 600 1.0625rem/1.294 var(--font-text);
+  --t-body: 400 1.0625rem/1.294 var(--font-text);
+  --t-subhead: 400 0.9375rem/1.333 var(--font-text);
+  --t-footnote: 400 0.8125rem/1.385 var(--font-text);
+  --t-section-header: 600 0.8125rem/1.385 var(--font-text);
+  --t-caption: 400 0.75rem/1.333 var(--font-text);
+  --t-amount: 700 1.25rem/1.2 var(--font-display);
+  --t-amount-large: 700 3.25rem/1.077 var(--font-display);
+  --s-xxs: 4px;
+  --s-xs: 8px;
+  --s-s: 12px;
+  --s-m: 16px;
+  --s-l: 20px;
+  --s-xl: 24px;
+  --s-xxl: 32px;
+  --s-xxxl: 48px;
+  --r-thumb: 6px;
+  --r-control: 12px;
+  --r-group: 14px;
+  --r-card: 22px;
+  --r-photo: 14px;
+  --r-sheet: 24px;
+  --r-pill: 999px;
+  --z-tap-min: 44px;
+  --z-row-min: 56px;
+  --z-button: 50px;
+  --z-thumb-w: 52px;
+  --z-thumb-h: 34px;
+  --z-icon: 22px;
+  --z-band: 200px;
+  --z-band-city: 62px;
+  --z-logo-min: 20px;
+  --z-app-icon-tile: 72px;
+  --b-focus-width: 2px;
+  --b-focus-offset: 2px;
+  --b-hairline: 1px;
+  --l-content-max: 1120px;
+  --l-measure: 680px;
+  --l-gutter-compact: 20px;
+  --l-gutter-wide: 40px;
+  --bp-compact: 600px;
+  --bp-medium: 840px;
+  --bp-expanded: 1200px;
+  --m-fast: 150ms;
+  --m-base: 250ms;
+  --m-slow: 400ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-exit: cubic-bezier(0.3, 0, 1, 1);
+  --shadow-photo: 0 12px 28px rgb(11 15 23 / 0.25);
+}
+.num, .money { font-variant-numeric: tabular-nums lining-nums; }
+/* Browser surfaces carry the system too: selection, caret, focus ring, scrollbars, underlines. */
+::selection { background: var(--c-tint-soft); color: var(--c-text); }
+:root { caret-color: var(--c-tint); scrollbar-color: var(--c-separator) transparent; accent-color: var(--c-tint); }
+a { text-underline-position: from-font; text-decoration-thickness: from-font; text-underline-offset: 0.2em; }
+:focus-visible { outline: var(--b-focus-width) solid var(--c-tint); outline-offset: var(--b-focus-offset); }
+/* Motion: movement is opt-in. Under Reduce Motion, slides and scales become 150 ms cross-fades (state changes stay visible). */
+@media (prefers-reduced-motion: reduce) { :root { --m-base: 150ms; --m-slow: 150ms; } [data-motion=move] { transform: none !important; transition-property: opacity !important; } * { scroll-behavior: auto !important; } }
