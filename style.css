@@ -5,7 +5,7 @@
 
 /* Go Map sky + Tangerine accent (the app's default) for links */
 :root {
-  --sky-1: #0B0E37; --sky-2: #2B2766; --sky-3: #5E3A4E; --sky-4: #B34A12; --sky-glow: #FF7A1A;
+  --sky-1: #0B0E37; --sky-2: #2B2766; --sky-3: #6A4B82; --sky-4: #C46A5A; --sky-glow: #C46A5A;
   --c-tint: light-dark(#A44E01, #FFA56D);
   --c-tint-soft: light-dark(#ECE4DE, #342926);
 }
@@ -116,10 +116,6 @@ footer .wrap { padding-top: 28px; padding-bottom: 48px; border-top: 1px solid va
 }
 @media (min-width: 840px) {
   .wrap { padding: 0 var(--l-gutter-wide); }
-  .hero { padding: 72px 0 112px; }
-  .hero-grid { grid-template-columns: minmax(0, 1fr) auto; gap: 48px; }
-  .hero-phones .phone { width: 239px; }
-  .hero-phones .phone.side { width: 200px; }
   footer .wrap { grid-template-columns: auto 1fr; align-items: center; }
   .foot-links { justify-content: flex-end; }
   .legal { grid-column: 1 / -1; }
@@ -133,4 +129,20 @@ footer .wrap { padding-top: 28px; padding-bottom: 48px; border-top: 1px solid va
   .hero-phones .phone.side { width: 34%; }
   .hero-phones .phone.left { transform: rotate(-6deg) translateX(12%); }
   .hero-phones .phone.right { transform: rotate(6deg) translateX(-12%); }
+}
+/* v5: two-column hero starts at 960px (was 840px), so the copy column is never squeezed */
+@media (min-width: 960px) {
+  .hero { padding: 72px 0 112px; }
+  .hero-grid { grid-template-columns: minmax(0, 1fr) auto; gap: 48px; }
+  .hero-phones .phone { width: 239px; }
+  .hero-phones .phone.side { width: 200px; }
+}
+@media (max-width: 959px) {
+  /* v5: keep the stacked fan clear of the warm bottom band of the shared dusk sky */
+  .hero { padding-bottom: 150px; }
+}
+@media (min-width: 960px) and (max-width: 1099px) {
+  /* fan keeps its stacked 190/160 size here so the copy column is not squeezed */
+  .hero-phones .phone { width: 190px; }
+  .hero-phones .phone.side { width: 160px; }
 }
