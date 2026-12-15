@@ -41,8 +41,14 @@ h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(2.5rem
 .hero :focus-visible { outline-color: var(--c-on-band); }
 @media (hover: hover) { .btn.ghost:hover { background: rgb(243 239 230 / 0.1); } }
 
-.hero-shot { display: flex; justify-content: center; }
-.hero-shot img { display: block; width: 230px; height: auto; border-radius: 28px; box-shadow: var(--shadow-photo); outline: 1px solid rgb(255 255 255 / 0.14); outline-offset: -1px; }
+/* Hero phones: Pocket Organiser v2 fan (three framed screens, middle one in front). Flat frames: solid fill, no gradient bezel, no shadow, no glow. */
+.hero-phones { display: flex; justify-content: center; align-items: flex-end; padding: 8px 0 0; min-width: 0; }
+.hero-phones .phone { position: relative; display: block; flex: none; width: 150px; padding: 6px; border-radius: 34px; background: #0E1118; outline: 1px solid rgb(255 255 255 / 0.16); outline-offset: -1px; }
+.hero-phones .phone img { display: block; width: 100%; height: auto; border-radius: 28px; }
+.hero-phones .phone.side { width: 128px; }
+.hero-phones .phone.left { transform: rotate(-6deg) translateX(22px); }
+.hero-phones .phone.right { transform: rotate(6deg) translateX(-22px); }
+.hero-phones .phone.mid { z-index: 2; }
 
 section { padding: 40px 0 8px; }
 h2 { font-family: var(--font-display); font-weight: 700; font-size: 1.625rem; line-height: 1.25; margin: 0 0 16px; text-wrap: balance; }
@@ -105,13 +111,15 @@ footer .wrap { padding-top: 28px; padding-bottom: 48px; border-top: 1px solid va
   .steps3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
   .steps3 li { grid-template-columns: minmax(0, 1fr); }
   .steps3 img { max-width: 260px; margin: 0 auto; }
-  .hero-shot img { width: 260px; }
+  .hero-phones .phone { width: 190px; }
+  .hero-phones .phone.side { width: 160px; }
 }
 @media (min-width: 840px) {
   .wrap { padding: 0 var(--l-gutter-wide); }
   .hero { padding: 72px 0 112px; }
   .hero-grid { grid-template-columns: minmax(0, 1fr) auto; gap: 48px; }
-  .hero-shot img { width: 280px; }
+  .hero-phones .phone { width: 239px; }
+  .hero-phones .phone.side { width: 200px; }
   footer .wrap { grid-template-columns: auto 1fr; align-items: center; }
   .foot-links { justify-content: flex-end; }
   .legal { grid-column: 1 / -1; }
@@ -119,4 +127,10 @@ footer .wrap { padding-top: 28px; padding-bottom: 48px; border-top: 1px solid va
 @media (max-width: 420px) {
   .logo { width: 56px; height: 56px; border-radius: 14px; }
   h1 { font-size: clamp(2rem, 9.2vw, 2.5rem); }
+}
+@media (max-width: 599px) {
+  .hero-phones .phone { width: 40%; }
+  .hero-phones .phone.side { width: 34%; }
+  .hero-phones .phone.left { transform: rotate(-6deg) translateX(12%); }
+  .hero-phones .phone.right { transform: rotate(6deg) translateX(-12%); }
 }
